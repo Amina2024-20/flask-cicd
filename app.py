@@ -9,7 +9,7 @@ def somme(a, b):
 
 @app.get("/")
 def home():
-    return jsonify(message="Bonjour depuis le pipeline CI/CD Jenkins et Docker", version="1.0")
+    return jsonify(message="Bonjour depuis le pipeline CI/CD Jenkins et Docker", version="2.0")
 
 
 @app.get("/health")
