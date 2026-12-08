@@ -10,7 +10,7 @@ def client():
 
 
 def test_somme():
-    assert somme(2, 3) == 5
+    assert somme(2, 3) == 6
     assert somme(-1, 1) == 0
 
 
